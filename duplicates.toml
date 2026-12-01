@@ -1,0 +1,91 @@
+# The watch list: duplicated crates outside the convergence set, and each holder of an
+# older copy with its class. Written by `house duplicates` (eidetic, crates/house);
+# the weekly sweep rewrites it and no hook reads it. Eidetic's convergence plan D4.
+
+[[duplicate]]
+crate = "base64"
+copies = ["0.22.1 from crates.io", "0.23.1 from crates.io"]
+holders = [
+  { holds = "0.22.1", holder = "pem 3.0.6", class = "goes with it" },
+  { holds = "0.22.1", holder = "rtc-signal 0.21.1", class = "family" },
+  { holds = "0.22.1", holder = "rtc-stun 0.21.1", class = "family" },
+]
+
+[[duplicate]]
+crate = "cpufeatures"
+copies = ["0.2.17 from crates.io", "0.3.1 from crates.io"]
+holders = [
+  { holds = "0.2.17", holder = "aes 0.8.4", class = "drops it", newer = "0.9.4" },
+  { holds = "0.2.17", holder = "sha1 0.10.7", class = "drops it", newer = "0.11.0" },
+]
+
+[[duplicate]]
+crate = "getrandom"
+copies = ["0.2.17 from crates.io", "0.4.3 from crates.io"]
+holders = [
+  { holds = "0.2.17", holder = "rand_core 0.6.4", class = "goes with it" },
+  { holds = "0.2.17", holder = "ring 0.17.14", class = "latest" },
+]
+
+[[duplicate]]
+crate = "pem"
+copies = ["3.0.6 from crates.io", "4.0.0 from crates.io"]
+holders = [
+  { holds = "3.0.6", holder = "rtc 0.21.1", class = "family" },
+  { holds = "3.0.6", holder = "rtc-dtls 0.21.1", class = "family" },
+]
+
+[[duplicate]]
+crate = "rand_core"
+copies = ["0.10.1 from crates.io", "0.6.4 from crates.io"]
+holders = [
+  { holds = "0.6.4", holder = "crypto-common 0.1.7", class = "drops it", newer = "0.2.2" },
+]
+
+[[duplicate]]
+crate = "socket2"
+copies = ["0.5.10 from crates.io", "0.6.5 from crates.io"]
+holders = [
+  { holds = "0.5.10", holder = "hyper 0.14.32", class = "drops it", newer = "1.13.0" },
+]
+
+[[duplicate]]
+crate = "syn"
+copies = ["2.0.119 from crates.io", "3.0.9 from crates.io"]
+holders = [
+  { holds = "2.0.119", holder = "asn1-rs-derive 0.5.1", class = "still needs it", newer = "0.7.0" },
+  { holds = "2.0.119", holder = "asn1-rs-impl 0.2.0", class = "still needs it", newer = "0.3.0" },
+  { holds = "2.0.119", holder = "munge_macro 0.4.7", class = "latest" },
+  { holds = "2.0.119", holder = "synstructure 0.13.2", class = "goes with it" },
+  { holds = "2.0.119", holder = "thiserror-impl 1.0.69", class = "goes with it" },
+]
+
+[[duplicate]]
+crate = "synstructure"
+copies = ["0.13.2 from crates.io", "0.14.0 from crates.io"]
+holders = [
+  { holds = "0.13.2", holder = "asn1-rs-derive 0.5.1", class = "still needs it", newer = "0.7.0" },
+]
+
+[[duplicate]]
+crate = "thiserror"
+copies = ["1.0.69 from crates.io", "2.0.21 from crates.io"]
+holders = [
+  { holds = "1.0.69", holder = "asn1-rs 0.6.2", class = "drops it", newer = "0.7.2" },
+  { holds = "1.0.69", holder = "x509-parser 0.16.0", class = "drops it", newer = "0.18.1" },
+]
+
+[[duplicate]]
+crate = "thiserror-impl"
+copies = ["1.0.69 from crates.io", "2.0.21 from crates.io"]
+holders = [
+  { holds = "1.0.69", holder = "thiserror 1.0.69", class = "goes with it" },
+]
+
+[[duplicate]]
+crate = "windows-sys"
+copies = ["0.52.0 from crates.io", "0.61.2 from crates.io"]
+holders = [
+  { holds = "0.52.0", holder = "ring 0.17.14", class = "latest" },
+  { holds = "0.52.0", holder = "socket2 0.5.10", class = "goes with it" },
+]
